@@ -1,5 +1,7 @@
 # Job Hunter
+
 Dharak Vasavda | d_vasavda@u.pacific.edu
+
 Nathan Luu | n_luu1@u.pacific.edu
 
 February 9, 2020
