@@ -4,7 +4,7 @@ Dharak Vasavda | d_vasavda@u.pacific.edu
 
 Nathan Luu | n_luu1@u.pacific.edu
 
-February 9, 2020
+
 ## Project Overview
 Job Hunter is an online web service which helps folks find jobs according to their given filters. The goal of this service is to help aggregate multiple job-finding websites such as LinkedIn and Glassdoor together. This will create simplicity and ease-of-use for the end user to search for a job. To add, Job Hunter is a cross platform tool hosted online and supported by most modern web browsers. The key difference between Job Hunter and other job hunting websites is that Job Hunter will actively scan jobs on multiple Job posting websites and congregate them into one. This will make job hunting easier.
 
