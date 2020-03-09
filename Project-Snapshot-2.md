@@ -13,3 +13,4 @@ Sunday, March 8, 2020
 
 ## Challenges Impeding Roadmap
 - 
+**![](https://github.com/comp195/Spring2020Project-cannifs-children/blob/master/Documents/gantt-chart.png)**
