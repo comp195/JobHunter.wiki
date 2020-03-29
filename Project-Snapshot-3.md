@@ -2,10 +2,11 @@ Sunday, March 29, 2020
 
 ## Completed Activities
 - Moved on with a newer solutions
+- Worked on new scraper for indeed.com which does not require a login
 - @Nathan Luu Front End website is in the works using React (JS)
 
 ## Activities Behind Schedule
-- 
+- Saving data to DB
 - Indeed.com data scraping
 
 ## Challenges Impeding Roadmap
