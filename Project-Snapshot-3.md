@@ -10,6 +10,11 @@ Sunday, March 29, 2020
 - Multiple search engine scraping
 - Need to link the database of results to React webpage
 
+## Tasks for Next Snapshot
+- Finish Indeed.com data scraping. Need to add more data points such as Days Ago Posted and Job Summary.
+- Add careerbuilder.com scraping
+- Link the scraped data to the React framework
+
 ## Challenges Impeding Roadmap
 - Scraping LinkedIn is no longer working. CAPTCHA prompts are blocking my requests to scrape. I will have to find a new route to go about this. (SOLVED)
 
