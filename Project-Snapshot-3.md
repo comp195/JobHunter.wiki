@@ -1,7 +1,7 @@
 Sunday, March 29, 2020
 
 ## Completed Activities
-- Moved on with a newer solutions
+- Moved on with a newer data gathering solutions
 - Worked on new scraper for indeed.com which does not require a login
 - Scraping WORKS with Indeed.com, and the data is ported over to a file
 - @Nathan Luu Front End website is in the works using React (JS)
