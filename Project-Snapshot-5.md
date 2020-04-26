@@ -1,12 +1,12 @@
 Sunday, April 12, 2020
 
 ## Completed Activities
-- React webpage is nearly complete. Need to finalize touch ups.
+- React webpage is nearly complete. Need to finalize user interface touch ups.
 - Webpage is now deployed and hosted at https://confident-babbage-9cdf5d.netlify.app
 - All data scraping is finalized and cleaned up
 
 ## Activities Behind Schedule
-- None. If anything, final touch ups.
+- None. We hit finished most of our planned goals. If anything, final touch ups are needed.
 
 ## Tasks for Next Snapshot
 - Quarantine more
