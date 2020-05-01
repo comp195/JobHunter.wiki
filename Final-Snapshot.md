@@ -1,6 +1,6 @@
 Thursday, April 30, 2020
 ## For Senior Project - How do I run this app? In what form is the app?
-This project runs as a web application. To view the project and interact with it, you can visit the link: 
+This project runs as a web application. It is hosted on a website. To view the project and interact with it, you can visit the web link: 
 https://bit.ly/2VQZzfC
 
 ## For Senior Project - Where are all of the documents located?
